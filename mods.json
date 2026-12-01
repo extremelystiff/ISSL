@@ -19964,5 +19964,21 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6567030,
+    "name": "Player Boot Test",
+    "summary": "Ignore testing",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/player-boot-test",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/249a/6567030/crop_320x180/joannawick.jpg"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "3.1.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": []
   }
 ]
