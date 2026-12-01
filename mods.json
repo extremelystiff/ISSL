@@ -19980,5 +19980,23 @@
     "metadata_blob": "",
     "metadata_kvp": [],
     "tags": []
+  },
+  {
+    "id": 3929989,
+    "name": "GC WIP ZONE",
+    "summary": "test zone UwU",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/wipzone",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/de60/3929989/crop_320x180/logo.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "wdwdwD"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
