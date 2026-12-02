@@ -20016,5 +20016,23 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6557811,
+    "name": "Little Bird",
+    "summary": "Controllable Little Bird",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/little-bird",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/4b88/6557811/crop_320x180/modiologo.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.0.1"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
