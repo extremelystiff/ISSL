@@ -20034,5 +20034,21 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6567497,
+    "name": "VR Companion",
+    "summary": "This mod is intended to be used on servers with VR players. It removes the reload time enforcement to allow for manual reloads and fixes server position correction so VR players can use room scale movement.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/vr-companion",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/18a8/6567497/crop_320x180/instantreload_logo.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.1.1"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": []
   }
 ]
