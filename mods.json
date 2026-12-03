@@ -20050,5 +20050,21 @@
     "metadata_blob": "",
     "metadata_kvp": [],
     "tags": []
+  },
+  {
+    "id": 6569712,
+    "name": "AirCap Test",
+    "summary": "AirCap test",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/aircap-test",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/58e0/6569712/crop_320x180/aircap_test_black.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.1.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": []
   }
 ]
