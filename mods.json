@@ -20066,5 +20066,21 @@
     "metadata_blob": "",
     "metadata_kvp": [],
     "tags": []
+  },
+  {
+    "id": 6570861,
+    "name": "Half-Life Voices",
+    "summary": "HECU for Security, Civil Protection for Insurgents. Standalone voices with coughs, pain, breathing, melee effort and death sounds.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/half-life-voices",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/70fa/6570861/crop_320x180/listing.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "1.0.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": []
   }
 ]
