@@ -20082,5 +20082,21 @@
     "metadata_blob": "",
     "metadata_kvp": [],
     "tags": []
+  },
+  {
+    "id": 6570923,
+    "name": "Vexis Armory",
+    "summary": "Mods for our server",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/vexis-armory",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/ac1b/6570923/crop_320x180/vexisarmorylogo.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "1.0.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": []
   }
 ]
