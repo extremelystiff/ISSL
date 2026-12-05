@@ -20133,5 +20133,24 @@
       "[object Object]",
       "[object Object]"
     ]
+  },
+  {
+    "id": 6573517,
+    "name": "Reconstructed Dinghy Arsenal",
+    "summary": "The reconstructed Dinghy weapon arsenal as a standalone co-op theater. Repaired weapons, equipment, ammunition and weapon audio. Launch with DinghyArsenal.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/reconstructed-dinghy-arsenal",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/cf0c/6573517/crop_320x180/listing.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "1.0.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]",
+      "[object Object]"
+    ]
   }
 ]
