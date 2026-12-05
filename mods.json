@@ -20114,5 +20114,24 @@
     "metadata_blob": "",
     "metadata_kvp": [],
     "tags": []
+  },
+  {
+    "id": 6573244,
+    "name": "Overclock2",
+    "summary": "A co-op theater built around a reconstructed Dinghy arsenal, expanded faction voices, support systems, and a compact helmet HUD. Launch everything with oc2.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/overclock2",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/d7f1/6573244/crop_320x180/listing.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "2.0.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]",
+      "[object Object]"
+    ]
   }
 ]
