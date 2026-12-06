@@ -20152,5 +20152,21 @@
       "[object Object]",
       "[object Object]"
     ]
+  },
+  {
+    "id": 6576668,
+    "name": "Squad Settings",
+    "summary": "Fun test",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/squad-settings2",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/daf7/6576668/crop_320x180/logo.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": 1
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": []
   }
 ]
