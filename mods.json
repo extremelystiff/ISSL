@@ -20186,5 +20186,23 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6578616,
+    "name": "AFE2 Space Cruiser",
+    "summary": "The entire Space Cruiser as a 21-objective Checkpoint map. Security and Insurgent routes, standard and Xeno variants, auxiliary Night lighting and larger capture areas. Public beta.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/afe2-space-cruiser",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/0b89/6578616/crop_320x180/02-operations.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.3.0-beta.1"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
