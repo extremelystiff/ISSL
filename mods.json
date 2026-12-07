@@ -20168,5 +20168,23 @@
     "metadata_blob": "",
     "metadata_kvp": [],
     "tags": []
+  },
+  {
+    "id": 6559283,
+    "name": "Trivectum",
+    "summary": "Mutators do servidor Trivectum. TrivectumMunicao: caixas de municao que nascem no ponto ativo e renascem a cada captura.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/trivectum",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/bde6/6559283/crop_320x180/logo_trivectum.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.54.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
