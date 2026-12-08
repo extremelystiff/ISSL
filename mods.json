@@ -20204,5 +20204,23 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6581443,
+    "name": "Bethlehem Steel",
+    "summary": "Post-apocalyptic Checkpoint co-op across Bethlehem Steel, with radioactive rain (mandatory gas mask), buried industrial ruins and eight regional routes. Much of the map is based on a 1:1 blueprint of the original steelworks.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/bethlehem-steel",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/4faf/6581443/crop_320x180/421671756_repair.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.12.1-playtest"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
