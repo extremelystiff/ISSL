@@ -20260,5 +20260,23 @@
       "[object Object]",
       "[object Object]"
     ]
+  },
+  {
+    "id": 6592777,
+    "name": "ZAMBEEZ",
+    "summary": "Bethlehem Steel's Infected gameplay as a standalone mutator. Long-fingered infected attack both factions, and fallen fighters can rise again. Use normal scenarios; Bethlehem Steel is not required.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/zambeez",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/0c2f/6592777/crop_320x180/zambeez-cover.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.1.0-playtest"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
