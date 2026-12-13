@@ -20222,5 +20222,23 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6590591,
+    "name": "Bethlehem Steel - Infected",
+    "summary": "A third faction hunts both sides through the ruins of Bethlehem Steel. Play 16 day and night Checkpoint scenarios. Requires the Bethlehem Steel base map.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/bethlehem-steel-infected",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/e029/6590591/crop_320x180/cover.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.8.0-beta.1"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
