@@ -20240,5 +20240,25 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6592035,
+    "name": "Flyable Ka-52 Alligator",
+    "summary": "Flyable Ka-52 \"Alligator\" coaxial attack helicopter (solo &amp; dedicated servers): 2-seat Pilot/WSO, 2A42 30mm, S-8 rockets, laser-guided Vikhr ATGMs, White-Hot FLIR, 3D HUD &amp; coaxial AI Pilot. Needs CustomObjects for map spawns.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/flyable-ka-52-alligator",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/ed6f/6592035/crop_320x180/2026-12-14012325.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "1.0.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
   }
 ]
