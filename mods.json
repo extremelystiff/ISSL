@@ -20278,5 +20278,23 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6593275,
+    "name": "Lunar Frontier ? Apollo 17",
+    "summary": "A ten-point lunar Checkpoint operation across real Apollo 17 terrain and deep cassette-futurism caves. Low gravity, cycling airlocks, armed rovers, shuttle support and optional xenomorph encounters.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/lunar-frontier",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/862d/6593275/crop_320x180/logo.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.4.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
