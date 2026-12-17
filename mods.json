@@ -20333,5 +20333,21 @@
       "[object Object]",
       "[object Object]"
     ]
+  },
+  {
+    "id": 6597054,
+    "name": "Joanna's Server Test",
+    "summary": "Testing Server manager auto update",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/joannas-server-test",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/048d/6597054/crop_320x180/joannawick.jpg"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "3.1.2"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": []
   }
 ]
