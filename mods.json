@@ -20349,5 +20349,23 @@
     "metadata_blob": "",
     "metadata_kvp": [],
     "tags": []
+  },
+  {
+    "id": 6601036,
+    "name": "Close Quarters",
+    "summary": "Turn knife strikes and gun bashes into paired melee finishers. Includes German suplexes, crouched takedowns, rare wrestling moves and a cinematic shot that costs no ammo. Mutator name is CloseQuarters.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/close-quarters",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/b737/6601036/crop_320x180/closequarters-cover.jpg"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.5.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
