@@ -20367,5 +20367,18 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6607583,
+    "name": "Metropol",
+    "summary": "Modern city Checkpoint map for co-op. Eight objectives from A to H, playable as Security and as Insurgents, by day and by night.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/metropol",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/ab58/6607583/crop_320x180/logo_modio.png"
+    },
+    "modfile": null,
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": []
   }
 ]
