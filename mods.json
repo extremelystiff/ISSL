@@ -20380,5 +20380,45 @@
     "metadata_blob": "",
     "metadata_kvp": [],
     "tags": []
+  },
+  {
+    "id": 6608862,
+    "name": "RedAI COOP",
+    "summary": "?????????Experimental upload. Five skins for Checkpoint co-op. Mutator: RedAI12.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/redai-coop-experimental",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/0089/6608862/crop_320x180/logo.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.3.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
+  },
+  {
+    "id": 6608833,
+    "name": "Overwatch AI",
+    "summary": "Four enemy bot skill levels mixed in every wave: MOS-Qualified, Regular Army, Combat Veteran and Special Forces. Each bot gets its own level; the mix is set per server.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/overwatch-ai",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/be8d/6608833/crop_320x180/overwatchai_mod_logo.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.1.1"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
   }
 ]
