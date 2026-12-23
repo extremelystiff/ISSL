@@ -20456,5 +20456,23 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6616365,
+    "name": "Allegiant Stadium",
+    "summary": "Fight through a sand-buried Las Vegas stadium in six Checkpoint scenarios. Play East, West or the full 22-objective route as either faction. Choose Night for the golden sky.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/allegiant-stadium",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/a2a2/6616365/crop_320x180/19_cardbowl.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.46.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
