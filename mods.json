@@ -20438,5 +20438,23 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6615892,
+    "name": "Marcinko Announcer - Mickey Rourke (Rogue Warrior)",
+    "summary": "Hear Mickey Rourke as Dick Marcinko from Rogue Warrior call rounds, objectives and kill streaks. 100 uncensored English lines across 16 events, with captions. Strong language.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/marcinko-announcer",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/c4bb/6615892/crop_320x180/marcinko-announcer.jpg"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "1.2.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
