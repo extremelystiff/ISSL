@@ -20420,5 +20420,23 @@
       "[object Object]",
       "[object Object]"
     ]
+  },
+  {
+    "id": 6600147,
+    "name": "Hardcore HUD",
+    "summary": "HardcoreHUD",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/hardcorehud",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/c685/6600147/crop_320x180/screenshot_20261214_231305.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "1.4.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
