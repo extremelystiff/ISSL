@@ -20474,5 +20474,23 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6624213,
+    "name": "Xeno Containment",
+    "summary": "Bring Xenos to Checkpoint with the Xeno mutator. Hunt adults, watch for eggs and keep moving when a Facehugger breaks out. Works on its own.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/xeno-containment",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/9458/6624213/crop_320x180/farmhouse-hatching.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.2.6"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
