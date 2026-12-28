@@ -20526,5 +20526,23 @@
     "metadata_blob": "",
     "metadata_kvp": [],
     "tags": []
+  },
+  {
+    "id": 6630886,
+    "name": "Chicago Loop | Lake Effect",
+    "summary": "Fight through a snowbound downtown Chicago in a 21-objective Checkpoint campaign. Play Security or Insurgents, by day or night.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/chicago-loop",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/f4da/6630886/crop_320x180/loop-day.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.7.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
