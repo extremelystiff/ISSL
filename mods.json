@@ -20560,5 +20560,21 @@
     "metadata_blob": "",
     "metadata_kvp": [],
     "tags": []
+  },
+  {
+    "id": 6634280,
+    "name": "Hardcore Survival",
+    "summary": "Survival with hardcore rules at normal walking speed. Start with a pistol, take guns from dead enemies. Weapon crates only give ammo.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/hardcore-survival",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/2057/6634280/crop_320x180/logo.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.1.0"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": []
   }
 ]
