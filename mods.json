@@ -20544,5 +20544,21 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6612940,
+    "name": "Compass Radar 2027",
+    "summary": "Updated Compass Radar",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/compass-radar-2027",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/3809/6612940/crop_320x180/android-chrome-512x512.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.0.1"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": []
   }
 ]
