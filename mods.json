@@ -20576,5 +20576,23 @@
     "metadata_blob": "",
     "metadata_kvp": [],
     "tags": []
+  },
+  {
+    "id": 6637269,
+    "name": "?????? ? FWPaint ???????",
+    "summary": "? 79 ????? 6 ???????????????????????Six new finishes for 79 weapons and two vehicle liveries. Mutator FWPaint.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/fwpaint",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/b4a6/6637269/crop_320x180/fwpaint.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.3.1"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
