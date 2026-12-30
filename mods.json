@@ -20594,5 +20594,23 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6637298,
+    "name": "?????? ? FWStrike ????",
+    "summary": "????????????????????? 10 ???? 9 ??Expanded Checkpoint fire support, AI calls and a paged wheel. Use FWStrikeCoop with FWars.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/fwstrike",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/edb5/6637298/crop_320x180/fwstrike.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.3.36"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
