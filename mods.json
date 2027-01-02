@@ -20612,5 +20612,21 @@
     "tags": [
       "[object Object]"
     ]
+  },
+  {
+    "id": 6644215,
+    "name": "Irene",
+    "summary": "All units, Irene. I say again. Irene.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/irene",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/1e0f/6644215/crop_320x180/irene-modio.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.0.1"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": []
   }
 ]
