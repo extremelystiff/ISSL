@@ -20628,5 +20628,23 @@
     "metadata_blob": "",
     "metadata_kvp": [],
     "tags": []
+  },
+  {
+    "id": 6647438,
+    "name": "?????? ? FWStrikeWMS ?????WMS ????",
+    "summary": "?? WMS?? W01?W02 ???????????????? 21 ?????????Requires WMS. Use NorincoW01,FWStrikeWMS or NorincoW02,FWStrikeWMS. Disable standard FWStrike.",
+    "profileUrl": "https://mod.io/g/insurgencysandstorm/m/fwstrikewms",
+    "logo": {
+      "thumb_320x180": "https://thumb.modcdn.io/mods/51db/6647438/crop_320x180/fwstrikewms.png"
+    },
+    "modfile": {
+      "id": 0,
+      "version": "0.3.44"
+    },
+    "metadata_blob": "",
+    "metadata_kvp": [],
+    "tags": [
+      "[object Object]"
+    ]
   }
 ]
